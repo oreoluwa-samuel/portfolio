@@ -1,76 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Oreoluwa Samuel | Portfolio</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial;
-      background: #0f172a;
-      color: white;
-    }
-
-    header {
-      text-align: center;
-      padding: 50px;
-      background: #020617;
-    }
-
-    section {
-      padding: 40px;
-    }
-
-    .project {
-      background: #1e293b;
-      padding: 20px;
-      margin: 15px 0;
-      border-radius: 10px;
-    }
-
-    a {
-      color: #38bdf8;
-      text-decoration: none;
-      font-weight: bold;
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0912">
+<meta name="description" content="Olaiya Samuel Oreoluwa — IT Support, Web Development and Virtual Assistance.">
+<title>Olaiya Samuel Oreoluwa | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0912;--surface:#14111e;--surface2:#1b1727;--ink:#f7f4fc;--muted:#aaa3b8;--purple:#b69aff;--violet:#7c3aed;--line:rgba(190,166,255,.17);--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 78% -8%,rgba(124,58,237,.2),transparent 35%),var(--bg);color:var(--ink);font:16px/1.65 'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.mono{font:500 .76rem 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--purple)}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-.045em;margin:0}h1{font-size:clamp(2.8rem,6vw,5.3rem);max-width:780px}h1 em{font-style:normal;color:var(--purple)}h2{font-size:clamp(2rem,4vw,3.2rem)}p{margin-top:0}.top{position:sticky;top:0;z-index:9;background:#0b0912eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{font:800 1.1rem Manrope;letter-spacing:-.05em}.logo span{color:var(--purple)}.navlinks{display:flex;gap:23px;color:#d0c9dc;font-size:.9rem}.navlinks a:hover,.social a:hover{color:var(--purple)}.button{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;font-weight:700;background:linear-gradient(135deg,#9568f6,#6d28d9);border:1px solid #b69aff55;box-shadow:0 8px 25px #6d28d933;transition:.2s}.button:hover{transform:translateY(-2px)}.button.ghost{background:#ffffff08;border-color:var(--line);box-shadow:none}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:8px;font-size:1.1rem}
+.hero{padding:100px 0 90px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:24px}.eyebrow:before{content:'';height:1px;width:34px;background:var(--purple)}.intro{font-size:1.08rem;color:#c0b9cc;max-width:640px;margin:25px 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.facts{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-top:30px}.portrait-wrap{position:relative;width:min(100%,370px);margin-left:auto}.portrait-wrap:before{content:'';position:absolute;inset:8% -7% -7% 10%;border:1px solid #b69aff66;border-radius:24px;transform:rotate(4deg)}.portrait{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#322449,#171220);display:grid;place-items:center;text-align:center;padding:20px}.portrait img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center 25%}.portrait .placeholder{position:relative;color:#d9c9ff}.placeholder strong{display:block;font:800 4.5rem Manrope}.placeholder span{font-size:.8rem;color:#b9afca}.open{position:absolute;bottom:24px;left:-32px;background:#191523;border:1px solid var(--line);border-radius:11px;padding:12px 16px;font-size:.82rem;box-shadow:0 14px 30px #0008}.open b{display:block}.open small{color:var(--muted)}
+section.content{padding:88px 0;border-top:1px solid #ffffff0c}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:36px}.section-head h2{margin-top:10px}.section-head p{max-width:450px;color:var(--muted);margin:0}.about{display:grid;grid-template-columns:1fr 1fr;gap:50px}.about-copy{color:#c5bece}.about-copy p:last-child{margin-bottom:0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:13px}.stat,.card,.role,.education{border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#1a1625,#100e17);padding:22px}.stat strong{font:800 1.75rem Manrope;color:var(--purple);display:block}.stat span{font-size:.84rem;color:var(--muted)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{transition:.22s}.card:hover,.project:hover{transform:translateY(-4px);border-color:#b69aff66}.ico{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:#a78bfa1c;color:#d1bfff;font-size:1.15rem;margin-bottom:18px}.card h3{font-size:1.15rem;margin-bottom:10px}.card p,.project p,.role p,.education p{font-size:.91rem;color:var(--muted);margin:0}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.tag{font: .68rem 'DM Mono',monospace;color:#d2c2ff;background:#a78bfa13;border:1px solid #a78bfa28;padding:5px 8px;border-radius:6px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:17px}.project{padding:0;overflow:hidden;transition:.22s}.visual{height:155px;padding:23px;display:flex;align-items:end;background:radial-gradient(circle at 80% 15%,#9b74ef66,transparent 38%),linear-gradient(135deg,#281c3c,#12101a);border-bottom:1px solid var(--line)}.visual.alt{background:radial-gradient(circle at 15% 15%,#6d28d966,transparent 40%),linear-gradient(135deg,#201932,#12101a)}.visual.app{background:radial-gradient(circle at 70% 10%,#a78bfa66,transparent 40%),linear-gradient(135deg,#30203b,#12101a)}.visual b{font:800 clamp(1.6rem,3vw,2.3rem) Manrope;letter-spacing:-.06em}.project-body{padding:22px}.project-title{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:10px}.project h3{font-size:1.25rem}.status{font: .65rem 'DM Mono',monospace;color:#e1d5ff;border:1px solid #b69aff55;padding:5px 8px;border-radius:99px;white-space:nowrap}.project-link{display:inline-block;color:var(--purple);font-weight:700;font-size:.86rem;margin-top:16px}.project-link:hover{color:white}
+.experience{display:grid;grid-template-columns:1fr 1fr;gap:15px}.role{border-left:2px solid #9568f6;border-radius:0 14px 14px 0}.date{font: .72rem 'DM Mono',monospace;color:var(--purple)}.role h3{font-size:1.13rem;margin:8px 0 4px}.org{font-size:.9rem;color:#ddd2f0;margin-bottom:12px}.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.skill{padding:18px;border:1px solid var(--line);border-radius:13px;background:#ffffff06}.skill h3{font-size:.98rem;margin-bottom:10px}.skill ul{padding:0;margin:0;list-style:none;color:var(--muted);font-size:.85rem}.skill li{padding:5px 0;border-bottom:1px solid #ffffff0a}.skill li:last-child{border:0}.edu{display:grid;grid-template-columns:1fr 1fr;gap:14px}.education h3{font-size:1.1rem;margin:8px 0}.contactbox{padding:42px;border:1px solid #b69aff44;border-radius:20px;background:radial-gradient(ellipse at 90% 0%,#7c3aed33,transparent 45%),#15111f;display:flex;align-items:center;justify-content:space-between;gap:25px}.contactbox h2{max-width:580px;margin:10px 0 12px}.contactbox p{color:var(--muted);margin:0}.contactlinks{display:flex;flex-direction:column;gap:12px;min-width:245px;color:#ddd5e9;font-size:.9rem}.contactlinks a:hover{color:var(--purple)}footer{padding:25px 0;border-top:1px solid var(--line);color:#8e879b;font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.social{display:flex;gap:18px}
+@media(max-width:900px){.navlinks{gap:13px}.grid3{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.hero-grid{gap:30px}}
+@media(max-width:700px){.wrap{width:calc(100% - 32px)}.nav{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#100e18;padding:18px 22px 22px;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.show{display:flex}.nav>.button{display:none}.hero{padding:62px 0 70px}.hero-grid{grid-template-columns:1fr}.portrait-wrap{width:min(78%,320px);margin:18px auto 0}.open{left:-24px}.section-head{display:block}.section-head p{margin-top:14px}.content{padding:68px 0!important}.about,.experience,.edu{grid-template-columns:1fr}.projects,.grid3{grid-template-columns:1fr}.contactbox{display:block;padding:28px}.contactlinks{margin-top:24px}.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.skills{grid-template-columns:1fr}.facts{gap:10px}.intro{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
 </head>
 <body>
-
-<header>
-  <h1>Olaiya Samuel Oreoluwa</h1>
-  <p>Web Developer | IT Support | Cybersecurity Enthusiast</p>
-</header>
-
-<section>
-  <h2>About Me</h2>
-  <p>I am a Computer Science graduate with experience in IT support and web development.</p>
-</section>
-
-<section>
-  <h2>Projects</h2>
-
-  <div class="project">
-    <h3>Bakery Management System</h3>
-    <a href="https://github.com/oreoluwa-samuel/bakery-management-system" target="_blank">
-      View Code
-    </a>
-  </div>
-
-  <div class="project">
-    <h3>Zoo Information System</h3>
-    <a href="https://github.com/oreoluwa-samuel/zoo-information-system" target="_blank">
-      View Code
-    </a>
-  </div>
-
-</section>
-
-<section>
-  <h2>Contact</h2>
-  <p>Email: Oreoluwahorlaiya@gmail.com</p>
-  <p>Phone Number: 07033946148</p>
-</section>
-
-</body>
-</html>
+<header class="top"><div class="wrap nav"><a class="logo" href="#home">OSO<span>.</span></a><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="navlinks" id="navlinks"><a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav><a class="button" href="mailto:horeoluwahorlaiya@gmail.com?subject=CV%20Request">Request my CV ↗</a></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow mono">IT SUPPORT · WEB DEVELOPMENT · VIRTUAL ASSISTANCE</div><h1>Technology that works. <em>Support you can count on.</em></h1><p class="intro">I'm <b>Olaiya Samuel Oreoluwa</b>, a Computer Science graduate with practical experience supporting users and IT operations, building responsive websites, and helping businesses stay organised through dependable virtual assistance.</p><div class="actions"><a class="button" href="#projects">Explore my work ↗</a><a class="button ghost" href="#contact">Let's connect</a></div><div class="facts"><span>⌖ Lagos, Nigeria</span><span>✦ Open to remote opportunities</span></div></div><div class="portrait-wrap"><div class="portrait"><img src="assets/profile.jpg" alt="Olaiya Samuel Oreoluwa" onerror="this.remove()"><div class="placeholder"><strong>OSO</strong><span>Professional portrait</span></div></div><div class="open"><b>Available for opportunities</b><small>IT Support · Web · Virtual Assistance</small></div></div></div></section>
+<section class="content" id="about"><div class="wrap"><div class="section-head"><div><div class="mono">01 / ABOUT ME</div><h2>Practical skills.<br>People-first support.</h2></div><p>Combining technical problem-solving with organisation, communication and a hands-on approach to getting things done.</p></div><div class="about"><div class="about-copy"><p>I hold a B.Sc. in Computer Science from Esfam Benin University, graduating in 2024 with a CGPA of 4.26/5.00. My experience includes IT support, computer systems maintenance, user assistance, digital documentation, web development and social media operations.</p><p>I've supported day-to-day technology needs in a business environment, gained practical ICT experience in a public-sector organisation and designed and deployed websites for business use.</p><p>I also provide virtual assistance, including administrative support, online research, data entry, document preparation and digital organisation. I enjoy making technology and everyday workflows easier for the people I work with.</p></div><div class="stats"><div class="stat"><strong>4.26/5.00</strong><span>B.Sc. Computer Science CGPA</span></div><div class="stat"><strong>10</strong><span>Staff supported in IT role</span></div><div class="stat"><strong>200K+</strong><span>Cumulative TikTok content views</span></div><div class="stat"><strong>3</strong><span>Core service areas</span></div></div></div></div></section>
+<section class="content" id="services"><div class="wrap"><div class="section-head"><div><div class="mono">02 / SERVICES</div><h2>How I can help.</h2></div><p>Reliable technical, creative and administrative support for businesses, teams and individuals.</p></div><div class="grid3">
+<article class="card"><div class="ico">⌘</div><h3>IT Support & Operations</h3><p>Day-to-day user assistance, hardware and software troubleshooting, computer maintenance, meeting technology setup and digital document organisation.</p><div class="tags"><span class="tag">User Support</span><span class="tag">Troubleshooting</span><span class="tag">IT Operations</span></div></article>
+<article class="card"><div class="ico">⌘</div><h3>Web Development</h3><p>Responsive business websites and practical web experiences, from page structure and interface styling to deployment and domain configuration.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">WordPress</span></div></article>
+<article class="card"><div class="ico">✳</div><h3>Virtual Assistance</h3><p>Administrative support, online research, data entry, document formatting, file organisation, scheduling and general digital assistance.</p><div class="tags"><span class="tag">Admin Support</span><span class="tag">Research</span><span class="tag">Google Workspace</span></div></article>
+<article class="card"><div class="ico">◉</div><h3>Social Media Support</h3><p>Content scheduling and publishing, campaign assistance, platform coordination and basic performance monitoring.</p><div class="tags"><span class="tag">TikTok</span><span class="tag">Content Scheduling</span><span class="tag">Canva</span></div></article>
+<article class="card"><div class="ico">▤</div><h3>Documentation & Organisation</h3><p>Digital filing, document preparation, records organisation and careful handling of business information.</p><div class="tags"><span class="tag">Microsoft Office</span><span class="tag">Google Workspace</span></div></article>
+<article class="card"><div class="ico">✧</div><h3>AI-Assisted Productivity</h3><p>Using AI tools to assist with research, drafting, planning and everyday productivity workflows.</p><div class="tags"><span class="tag">ChatGPT</span><span class="tag">Claude</span><span class="tag">Gemini</span></div></article>
+</div></div></section>
+<section class="content" id="experience"><div class="wrap"><div class="section-head"><div><div class="mono">03 / EXPERIENCE</div><h2>Experience through<br>real work.</h2></div><p>Supporting people, systems and digital operations across different working environments.</p></div><div class="experience">
+<article class="role"><div class="date">AUG 2024 — DEC 2025</div><h3>IT Specialist / Technical Support</h3><div class="org">Davmarola Ventures Nigeria Limited</div><p>Maintained computer systems, hardware and software for approximately 10 staff; provided day-to-day technical support; organised sensitive company documents; checked digital links and files; and assisted with virtual and in-person meeting setup.</p></article>
+<article class="role"><div class="date">APR 2026 — SEP 2026</div><h3>TikTok Poster</h3><div class="org">Blossom VA Services</div><p>Published scheduled content, supported social media campaigns, monitored engagement metrics and collaborated with team members. Contributed to content that generated over 200,000 cumulative views.</p></article>
+<article class="role"><div class="date">JUL 2023 — OCT 2023</div><h3>IT Intern (SIWES)</h3><div class="org">Lagos State Public Service Staff Development Centre (PSSDC)</div><p>Assisted with computer system maintenance, troubleshooting, basic network management and ICT operations. Supported ICT teams with technical setup for staff meetings and conference halls.</p></article>
+</div></div></section>
+<section class="content" id="projects"><div class="wrap"><div class="section-head"><div><div class="mono">04 / SELECTED WORK</div><h2>Projects I've worked on.</h2></div><p>Business websites and digital products that demonstrate practical development and problem-solving.</p></div><div class="projects">
+<article class="card project"><div class="visual"><b>KENZORA / AUTO</b></div><div class="project-body"><div class="project-title"><h3>Kenzora Auto</h3><span class="status">LIVE</span></div><p>Automotive business website with vehicle inventory, enquiry workflows, image uploads and an administrative dashboard. Built using frontend technologies and Firebase services.</p><div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Firebase</span><span class="tag">Cloudinary</span></div><a class="project-link" href="https://oreoluwa-samuel.github.io/kenzora_auto/" target="_blank" rel="noopener">Visit live website ↗</a></div></article>
+<article class="card project"><div class="visual alt"><b>CEDAR BLOOM</b></div><div class="project-body"><div class="project-title"><h3>Cedar Bloom Wellness</h3><span class="status">LIVE</span></div><p>Responsive multi-page website for a US wellness business, including service information, insurance and rates, contact details and custom-domain deployment.</p><div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Cloudflare DNS</span><span class="tag">GitHub Pages</span></div><a class="project-link" href="https://cedarbloomwellness.com/" target="_blank" rel="noopener">Visit live website ↗</a></div></article>
+<article class="card project"><div class="visual app"><b>ZORVIN / MOBILE</b></div><div class="project-body"><div class="project-title"><h3>Zorvin Mobile App</h3><span class="status">ONGOING DEVELOPMENT</span></div><p>The app is currently downloadable on Android devices. Development is ongoing, with newer versions and improvements planned. An iOS version is also planned for a future release. Build links may change as updates are published.</p><div class="tags"><span class="tag">Expo</span><span class="tag">Android</span><span class="tag">In Development</span></div><a class="project-link" href="https://expo.dev/accounts/kelvin-samuel/projects/zorvin/builds/9081825e-5143-4048-9512-301846d42edd" target="_blank" rel="noopener">View current Android build ↗</a></div></article>
+<article class="card project"><div class="visual alt"><b>WEB / DESIGN</b></div><div class="project-body"><div class="project-title"><h3>Other Web & Design Projects</h3><span class="status">COLLECTION</span></div><p>A collection of additional web development and design work, including smaller applications and interface experiments.</p><div class="tags"><span class="tag">Web Development</span><span class="tag">UI</span><span class="tag">Design</span></div><a class="project-link" href="https://oreoluwa-samuel.github.io/MyProjects./" target="_blank" rel="noopener">Explore project collection ↗</a></div></article>
+</div></div></section>
+<section class="content" id="skills"><div class="wrap"><div class="section-head"><div><div class="mono">05 / TOOLKIT</div><h2>Skills & tools.</h2></div><p>Tools and capabilities used across technical support, administration, development and digital work.</p></div><div class="skills">
+<div class="skill"><h3>IT & Technical Support</h3><ul><li>Hardware troubleshooting</li><li>Software support</li><li>Computer maintenance</li><li>Basic network management</li><li>User assistance</li></ul></div>
+<div class="skill"><h3>Web & Development</h3><ul><li>HTML, CSS, JavaScript</li><li>WordPress</li><li>Basic Python</li><li>GitHub & VS Code</li><li>Cloudflare DNS</li></ul></div>
+<div class="skill"><h3>Virtual & Admin Support</h3><ul><li>Microsoft Word & Excel</li><li>Google Workspace</li><li>Digital filing</li><li>Document management</li><li>Zoom & Microsoft Teams</li></ul></div>
+<div class="skill"><h3>Digital & Creative</h3><ul><li>Social media publishing</li><li>Canva</li><li>Basic Photoshop</li><li>Video editing</li><li>ChatGPT, Claude & Gemini</li></ul></div>
+</div></div></section>
+<section class="content" id="education"><div class="wrap"><div class="section-head"><div><div class="mono">06 / EDUCATION & CERTIFICATION</div><h2>Learning and credentials.</h2></div></div><div class="edu"><article class="education"><div class="mono">GRADUATED 2024</div><h3>B.Sc. Computer Science</h3><p>Esfam Benin University, Porto-Novo, Benin Republic<br>CGPA: 4.26/5.00</p></article><article class="education"><div class="mono">2025</div><h3>Full-Stack Development Certificate</h3><p>FBN App Academy</p></article></div></div></section>
+<section class="content" id="contact"><div class="wrap"><div class="contactbox"><div><div class="mono">07 / CONTACT</div><h2>Let's make something work better.</h2><p>Open to IT support, web development, virtual assistant and remote support opportunities.</p><div class="actions" style="margin-top:22px"><a class="button" href="mailto:horeoluwahorlaiya@gmail.com?subject=Professional%20Enquiry">Email me ↗</a><a class="button ghost" href="https://www.fiverr.com/s/DmQAb2a" target="_blank" rel="noopener">Hire me on Fiverr ↗</a></div></div><div class="contactlinks"><a href="mailto:horeoluwahorlaiya@gmail.com">✉ horeoluwahorlaiya@gmail.com</a><a href="tel:+2347033946148">☎ +234 703 394 6148</a><a href="https://www.linkedin.com/in/oreoluwa-olaiya-5522b1438/" target="_blank" rel="noopener">in LinkedIn ↗</a><a href="https://github.com/oreoluwa-samuel" target="_blank" rel="noopener">⌘ GitHub ↗</a><a href="https://www.fiverr.com/s/DmQAb2a" target="_blank" rel="noopener">Fiverr freelance profile ↗</a></div></div></div></section>
+</main><footer><div class="wrap foot"><span>© <span id="year"></span> Olaiya Samuel Oreoluwa. All rights reserved.</span><div class="social"><a href="https://github.com/oreoluwa-samuel">GitHub</a><a href="https://www.linkedin.com/in/oreoluwa-olaiya-5522b1438/">LinkedIn</a><a href="#home">Back to top ↑</a></div></div></footer>
+<script>
+const m=document.getElementById('menu'),n=document.getElementById('navlinks');m.addEventListener('click',()=>{const s=n.classList.toggle('show');m.setAttribute('aria-expanded',String(s));m.textContent=s?'×':'☰'});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('show');m.setAttribute('aria-expanded','false');m.textContent='☰'}));document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
